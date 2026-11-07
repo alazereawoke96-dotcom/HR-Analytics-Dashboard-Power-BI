@@ -13,6 +13,7 @@ This HR Analytics project uses Power BI to analyze employee attrition, workforce
 ### 3. Salary and Performance Dashboard
 <img width="767" height="412" alt="salary and performance" src="https://github.com/user-attachments/assets/f77734a9-ba05-4efb-b491-f5724afe28f2" />
 
+Dataset: https://www.kaggle.com/datasets/mohammadkaiftahir/hr-analytics?resource=download
 
 # DAX Documentation — HR Analytics Project
 
